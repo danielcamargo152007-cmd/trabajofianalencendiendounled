@@ -5,34 +5,87 @@
 <meta charset="UTF-8">
 
 <title>Herramientas</title>
+ <style>
+  @media screen and (max-width:600px) {
+.imagen img{
+        width:100% !important;
+        max-width:100%;
+        height:auto;
+        display: block;
+}
+.cabezotes img{
+        width:100% !important;
+        max-width:100% !important;
+        height:auto !important;
+        min-width:0  !important;
+        box-sizing: border-box !important;
+        overflow: hidden;
+}
+        
+  .forzar-ajuste {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+  }
+.div_ppal{
+ width:100% !important;
+ max-width:100%;
+ margin:0px auto;
+}
+.audios audio{
+ width:100% !important;
+ max-width:100%;
+ margin:0px auto;  
+}  
+.videos video{
+ width:100% !important;
+ max-width:100% !important;
+ min-width:0  !important;
+box-sizing: border-box !important;
+}  
+   .forzar-video {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+  }
+}
+ </style>
 
 </head>
 
 <body>
 
-<div style="width:60%;background-color:#8FBBFA;margin:auto;font-family:Comic Sans MS;font-size:18px">
+<div class="div_ppal" style="width:60%;background-color:#8FBBFA;margin:auto;font-family:Comic Sans MS;font-size:18px">
 <br>
 <div style="text-align:center;">
 <p style="text-align:center;">
-<img src="cabezote.png" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width:100%;max-width:620px;height:auto; border-radius:12px; box-shadow:10px 10px 10px ">
+ <div cass="cabezotes#>
+<img class="forzar-ajuste" src="cabezote.png" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width:100%;max-width:620px;height:auto; border-radius:12px; box-shadow:10px 10px 10px ">
+ </div>
 </p>
 <p style="text-align:center">En este taller encenderemos un led utilizando pila 9V, protoboard, resistencia, cables, led.</p> 
 <div style="text-align: center;">
-<audio src="audio bienvenida encendiendo un led.mp3" controls></audio>
+<audio class="audios" src="audio bienvenida encendiendo un led.mp3" controls></audio>
 <br>
 <br>
-<img src="imagen pag inicio.jpeg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width:400px;height:auto; border-radius:12px; box-shadow:10px 10px 10px ">
+<img class="imagen"src="imagen pag inicio.jpeg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width:400px;height:auto; border-radius:12px; box-shadow:10px 10px 10px ">
 <br><br>
 <details>
 <summary style="background-color:#8FF6FA;padding:12px 12px;text-align:left">INTRODUCCION</summary>
 <h2 style="color:black;font-size:18px">Introducción</h2>
 <br>
-<img src="imagen introduccion.jpeg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width:400px;height:auto;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="imagen introduccion.jpeg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width:400px;height:auto;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <p style="text-align:justify;padding:12px 12px"> ¡Hola! Qué gran aventura te espera hoy. Vas a aprender cómo darle vida a un LED armando tu primer circuito eléctrico sobre una protoboard.
 Conocerás el papel de cada componente: desde la batería que impulsa la energía, y el interruptor que la controla,
 hasta la resistencia que protege el LED, y los cables que conectan todo el recorrido,
 para que, paso a paso, veas cómo tu primer circuito brille por sí solo. ¡Prepárate para experimentar y ver la magia de la tecnología en acción!</p>
-<audio src="audio de introduccion.mp3" controls></audio>
+<audi class="audios" src="audio de introduccion.mp3" controls></audio>
 
 </details>
 <br>
@@ -55,17 +108,17 @@ para que, paso a paso, veas cómo tu primer circuito brille por sí solo. ¡Prep
 
 <tr style="background-color:">
 
-   <td style="text-align:center;vertical-align:top;padding:10px"><img src="protoboard.jpg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width: 200px;height:200px;border-radius:20px;box-shadow:12px 12px 12px lightblue;padding:12px 12px">
+   <td style="text-align:center;vertical-align:top;padding:10px"><img class="imagen" src="protoboard.jpg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width: 200px;height:200px;border-radius:20px;box-shadow:12px 12px 12px lightblue;padding:12px 12px">
 
-<p style="font-size:18px;font-family:Comic Sans MS;padding:12px 12px;text-align: left"> Es un tablero rectangular de plástico con múltiples orificios conectados internamente por láminas metálicas, que sirve para armar, conectar y probar circuitos electrónicos de manera rápida y segura sin necesidad de soldar, lo que permite corregir cualquier error al instante. </p><audio src="que es una protobord audio.mp3" controls style="width:100%;display:block;margin-top:10px"></audio></td>
+<p style="font-size:18px;font-family:Comic Sans MS;padding:12px 12px;text-align: left"> Es un tablero rectangular de plástico con múltiples orificios conectados internamente por láminas metálicas, que sirve para armar, conectar y probar circuitos electrónicos de manera rápida y segura sin necesidad de soldar, lo que permite corregir cualquier error al instante. </p><audio class="audios" src="que es una protobord audio.mp3" controls style="width:100%;display:block;margin-top:10px"></audio></td>
 
-   <td style="text-align:center;vertical-align:top;padding:10px"> <img src="led.jpg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width: 200px;height:200px;border-radius:20px;box-shadow:12px 12px 12px lightblue">
+   <td style="text-align:center;vertical-align:top;padding:10px"> <img class="imagen" src="led.jpg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width: 200px;height:200px;border-radius:20px;box-shadow:12px 12px 12px lightblue">
 
-<p style="font-size:18px;font-family:Comic Sans MS;padding:12px 12px;text-align: left"> Es un pequeño componente semiconductor que emite luz cuando la corriente eléctrica pasa a través de él en un solo sentido, y que actúa como el receptor del circuito al transformar la energía eléctrica que recibe en luz visible. </p><audio src="que es un led audio.mp3" controls style="width:100%;display:block;margin-top:10px"></audio></td>
+<p style="font-size:18px;font-family:Comic Sans MS;padding:12px 12px;text-align: left"> Es un pequeño componente semiconductor que emite luz cuando la corriente eléctrica pasa a través de él en un solo sentido, y que actúa como el receptor del circuito al transformar la energía eléctrica que recibe en luz visible. </p><audio class="audios" src="que es un led audio.mp3" controls style="width:100%;display:block;margin-top:10px"></audio></td>
 
-   <td style="text-align:center;vertical-align:top;padding:10px"><img src="resistencia.jpg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width: 200px;height:200px;border-radius:20px;box-shadow:12px 12px 12px lightblue">
+   <td style="text-align:center;vertical-align:top;padding:10px"><img class="imagen" src="resistencia.jpg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width: 200px;height:200px;border-radius:20px;box-shadow:12px 12px 12px lightblue">
 
-<p style="font-size:18px;font-family:Comic Sans MS; padding:12px 12px;text-align: left">Es un pequeño componente con bandas de colores que sirve para limitar y regular la cantidad de corriente eléctrica que viaja por el circuito, protegiendo al LED para evitar que la energía directa de la batería lo queme de inmediato.</p><audio src="Resistencia audio.mp3" controls style="width:100%;display:block;margin-top:10px"></audio></td>
+<p style="font-size:18px;font-family:Comic Sans MS; padding:12px 12px;text-align: left">Es un pequeño componente con bandas de colores que sirve para limitar y regular la cantidad de corriente eléctrica que viaja por el circuito, protegiendo al LED para evitar que la energía directa de la batería lo queme de inmediato.</p><audio class="audios" src="Resistencia audio.mp3" controls style="width:100%;display:block;margin-top:10px"></audio></td>
 
 </tr>
 <tr style="background-color:lightblue">
@@ -78,19 +131,19 @@ para que, paso a paso, veas cómo tu primer circuito brille por sí solo. ¡Prep
    
 </tr>
 <tr>
- <td style="text-align:center;vertical-align:top;padding:10px"><img src="bateria.jpg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width: 200px;height:200px;border-radius:20px;box-shadow:12px 12px 12px lightblue">
+ <td style="text-align:center;vertical-align:top;padding:10px"><img class="imagen" src="bateria.jpg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width: 200px;height:200px;border-radius:20px;box-shadow:12px 12px 12px lightblue">
 
-<p style="font-size:18px;font-family:Comic Sans MS; padding:12px 12px;text-align: left">Es una fuente de alimentación portátil de corriente continua que cuenta con dos bornes en su parte superior y que cumple el papel de generador en el circuito, entregando el voltaje necesario para impulsar la electricidad y encender el LED.</p><audio src="que es la bateria audio.mp3" controls style="width:100%;display:block;margin-top:10px"></audio></td>
-
-
- <td style="text-align:center;vertical-align:top;padding:10px"><img src="cables.jpg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width: 200px;height:200px;border-radius:20px;box-shadow:12px 12px 12px lightblue">
-
-<p style="font-size:18px;font-family:Comic Sans MS; padding:12px 12px;text-align: left">Son cables flexibles recubiertos de aislante plástico con puntas metálicas rígidas en ambos extremos, que funcionan como los conductores del circuito al crear los caminos o puentes necesarios para que la corriente viaje entre diferentes puntos de la placa.</p><audio src="cables audio.mp3" controls style="width:100%;display:block;margin-top:10px"></audio></td>
+<p style="font-size:18px;font-family:Comic Sans MS; padding:12px 12px;text-align: left">Es una fuente de alimentación portátil de corriente continua que cuenta con dos bornes en su parte superior y que cumple el papel de generador en el circuito, entregando el voltaje necesario para impulsar la electricidad y encender el LED.</p><audio class="audios" src="que es la bateria audio.mp3" controls style="width:100%;display:block;margin-top:10px"></audio></td>
 
 
- <td style="text-align:center;vertical-align:top;padding:10px"><img src="conector.jpg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width: 200px;height:200px;border-radius:20px;box-shadow:12px 12px 12px lightblue">
+ <td style="text-align:center;vertical-align:top;padding:10px"><img class="imagen" src="cables.jpg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width: 200px;height:200px;border-radius:20px;box-shadow:12px 12px 12px lightblue">
 
-<p style="font-size:18px;font-family:Comic Sans MS; padding:12px 12px;text-align: left">Es un adaptador plástico que encaja a presión en los terminales de la batería y cuenta con dos cables de salida, cuya función es extraer la energía de forma firme y segura para llevarla directamente hacia la protoboard.</p><audio src="broche conector audio.mp3" controls style="width:100%;display:block;margin-top:10px"></audio></td>
+<p style="font-size:18px;font-family:Comic Sans MS; padding:12px 12px;text-align: left">Son cables flexibles recubiertos de aislante plástico con puntas metálicas rígidas en ambos extremos, que funcionan como los conductores del circuito al crear los caminos o puentes necesarios para que la corriente viaje entre diferentes puntos de la placa.</p><audio class="audios" src="cables audio.mp3" controls style="width:100%;display:block;margin-top:10px"></audio></td>
+
+
+ <td style="text-align:center;vertical-align:top;padding:10px"><img class="imagen" src="conector.jpg" alt="C:\Users\tuptc\Downloads\TRABAJO ACORDEON\Elkin camargo" style="width: 200px;height:200px;border-radius:20px;box-shadow:12px 12px 12px lightblue">
+
+<p style="font-size:18px;font-family:Comic Sans MS; padding:12px 12px;text-align: left">Es un adaptador plástico que encaja a presión en los terminales de la batería y cuenta con dos cables de salida, cuya función es extraer la energía de forma firme y segura para llevarla directamente hacia la protoboard.</p><audio class="audios" src="broche conector audio.mp3" controls style="width:100%;display:block;margin-top:10px"></audio></td>
 </tr>
 </table>
 
@@ -101,9 +154,11 @@ para que, paso a paso, veas cómo tu primer circuito brille por sí solo. ¡Prep
 <details>
 <summary style="background-color:#8FF6FA;padding:12px 12px;text-align:left">PASO A PASO </summary>
 <br>
+ <div class="videos">
 <div style="text-align:center;width:90%;background-color:#8FBBFA;margin:auto;">
-<video src="tutorial tinkercad.mp4" alt="tutorial tinkercad" controls style="width:100%;height:auto;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA"></video>
+<video class="forzar-video" src="tutorial tinkercad.mp4" alt="tutorial tinkercad" controls style="width:100%;height:auto;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA"></video>
 </div>
+ </div>  
 <br>
 </details>
 <br>
